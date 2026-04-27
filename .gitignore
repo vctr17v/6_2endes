@@ -1,0 +1,5 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+Actividad 6_2_extraido.txt
